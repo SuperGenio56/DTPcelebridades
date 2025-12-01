@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-biografia',
-  imports: [],
+  standalone: true,
   templateUrl: './biografia.html',
   styleUrl: './biografia.css',
 })

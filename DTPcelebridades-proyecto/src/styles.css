@@ -1,0 +1,112 @@
+/* You can add global styles to this file, and also import other style files */
+@import "./assets/bootstrap-5.3.2-dist/css/bootstrap.min.css";
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: black;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+}
+.form-label {
+  text-align: left;
+  display: block;
+}
+#Contacto{
+  text-align: left;
+}
+.form-check-label{
+  text-align: left;
+  display: block;
+}
+.card-img-top {
+  height: 700px;
+  width: 100%;
+  object-fit: cover;
+}
+#BtnVideo{
+  width: 250px;
+  height: 70px;
+  font-size: 20px;
+}
+#fotoMoto{
+  height: 450px;
+}
+
+nav {
+  background-color: black;
+}
+
+main {
+  margin: 20px;
+  padding: 15px;
+  text-align: center;
+}
+
+section {
+  margin: 10px;
+  padding: 10px;
+}
+
+article {
+  margin: 10px;
+  padding: 10px;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: black;
+  color: black;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  position: relative;
+  width: 100%;
+}
+
+img {
+  border-radius: 10px;
+  width: 100%;
+  height: auto;
+}
+
+.tabla-premios {
+  border: 2px solid black;
+  border-radius: 10px;
+  margin: 20px;
+  padding: 10px;
+}
+
+.carta {
+  border: 2px solid black;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+}
+
+.boton {
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.boton:hover {
+  background-color: gray;
+}
+
+.formulario {
+  margin: 20px;
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.modal-contenido {
+  padding: 15px;
+  text-align: center;
+}

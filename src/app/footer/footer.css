@@ -1,0 +1,9 @@
+footer {
+  background-color: black;
+  color: black;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  position: relative;
+  width: 100%;
+}

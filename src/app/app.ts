@@ -3,9 +3,8 @@ import { RouterOutlet } from '@angular/router';
 
 import { Header } from './header/header'
 import { Footer } from './footer/footer'
-import { Menu } from './menu/menu'
 
-import { Inicio } from './inicio/inicio';
+import { Menu } from './menu/menu'
 import { Biografia } from './biografia/biografia';
 import { Galeria } from './galeria/galeria';
 import { Premios } from './premios/premios';
@@ -13,7 +12,7 @@ import { Contacto } from './contacto/contacto';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Header, Footer, Menu, Inicio, Biografia, Galeria, Premios, Contacto],
+  imports: [RouterOutlet, Header, Footer, Menu, Biografia, Galeria, Premios, Contacto],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
